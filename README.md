@@ -1,6 +1,6 @@
 # 🛒 Product API : Spring Boot CRUD with MySQL
 
-🚀 A robust and scalable Spring Boot-based RESTful API project designed to perform *CRUD operations on Product entities, integrated with **MySQL*, using clean architecture and modular design for better maintainability and scalability,
+🚀 A robust and scalable Spring Boot-based RESTful API project designed to perform *CRUD operations on Product entities*, integrated with **MySQL**, using clean architecture and modular design for better maintainability and scalability.
 
 ---
 
@@ -13,7 +13,7 @@
 - ✅ Scalable codebase for real-time backend development and integration  
 
 ---
- 
+
 ## 🗂 Project Structure Overview
 
 <table>
@@ -21,10 +21,10 @@
     <td valign="top" width="25%">
 
 <pre>
-spring-boot-simple-crud-with-mysql
+springboot-crud-api
 ├── src
 │   ├── main/java
-│   │   └── com.jspider.spring_boot_simple_crud_with_mysql
+│   │   └── com.anishka.springbootcrud
 │   │       ├── controller
 │   │       │   └── ProductController.java        # Handles HTTP requests (GET, POST, PUT, DELETE)
 │   │       ├── dao
@@ -35,7 +35,7 @@ spring-boot-simple-crud-with-mysql
 │   │       │   └── ProductRepository.java        # JPA Repository interface
 │   │       ├── responses
 │   │       │   └── ResponseStructure.java        # Custom response wrapper for consistency
-│   │       └── SpringBootSimpleCrudWithMysqlApplication.java  # Main class
+│   │       └── SpringbootCrudApiApplication.java # Main class
 │
 │   ├── main/resources
 │   │   ├── application.properties                # DB config and server settings
@@ -45,21 +45,20 @@ spring-boot-simple-crud-with-mysql
 │   └── test/java                                 # Unit and integration tests (to be added)
 │
 ├── pom.xml                                       # Maven dependencies and plugins
-├── HELP.md                                       # Spring generated project help
 ├── mvnw, mvnw.cmd                                # Maven wrapper
 ├── target                                        # Compiled build output
 </pre>
 
 </td>
 <td valign="top" width="55%">
-  <img src="https://github.com/user-attachments/assets/079b2b9f-b935-4aea-9d41-dc989130e3de" alt="Eclipse Project Structure" width="100%" />
- 
+  <!-- Replace this with your own screenshot later -->
+  <img src="https://via.placeholder.com/600x400.png?text=Project+Structure" alt="Project Structure" width="100%" />
 </td>
 </tr>
 </table> 
+
 ---
-<img src="https://github.com/user-attachments/assets/939712d2-7094-4447-a997-745471c46dbc" alt="Eclipse Project Structure" width="100%" />
- 
+
 ## 🌐 Technologies Used
 
 - *Java 17* – Backend programming language  
@@ -87,43 +86,42 @@ spring-boot-simple-crud-with-mysql
 
 ## 📦 API Endpoints
 
-| Method | Endpoint              | Description                |
-|--------|-----------------------|----------------------------|
-| POST   | /products           | Create a new product       |
-| GET    | /products           | Get all products           |
-| GET    | /products/{id}      | Get a product by ID        |
-| PUT    | /products/{id}      | Update product by ID       |
-| DELETE | /products/{id}      | Delete product by ID       |
+| Method | Endpoint        | Description           |
+|--------|-----------------|-----------------------|
+| POST   | /products       | Create a new product  |
+| GET    | /products       | Get all products      |
+| GET    | /products/{id}  | Get a product by ID   |
+| PUT    | /products/{id}  | Update product by ID  |
+| DELETE | /products/{id}  | Delete product by ID  |
 
 ---
- 
-📌 Sample API Test:  
- 
-![postman](https://github.com/user-attachments/assets/9f0e39f1-1588-4c0e-b8da-18f0c1ab899b)
- 
+
+📌 Sample API Test (Postman Screenshot – Add your own later):  
+![Postman API Test](https://via.placeholder.com/600x300.png?text=Postman+API+Test)
+
 ---
-<h1 align="center">🛒Product API : API Automation Framework</h1>
+
+<h1 align="center">🛒 Product API : API Automation Framework</h1>
  
 🚀 A scalable and efficient API automation framework designed to validate and test Product API services, ensuring seamless integration, data integrity, and performance.
 
+---
 
-### 🎯 Objectives
+### 🎯 Automation Objectives
 ✔ Automate end-to-end API testing with CRUD operations <br>
 ✔ Validate API responses and data accuracy <br>
 ✔ Implement data-driven testing for broader coverage <br>
-✔ Generate detailed execution reports with Extent Reports <br>
+✔ Generate detailed execution reports <br>
 ✔ Ensure modular, maintainable, and scalable framework design <br>
 
-![WhatsApp Image 2025-05-23 at 20 37 18_592d0402](https://github.com/user-attachments/assets/d7d24e0e-a1da-449b-b79a-24312a7a60e2)
+<!-- Replace these with your own screenshots later -->
+![Automation Test Screenshot 1](https://via.placeholder.com/600x300.png?text=Automation+Test+1)  
+![Automation Test Screenshot 2](https://via.placeholder.com/600x300.png?text=Automation+Test+2)
 
- 
+---
 
-![WhatsApp Image 2025-05-23 at 20 35 39_0a1c84f6](https://github.com/user-attachments/assets/583fea34-e73b-4939-842b-25bab2de5298)
-
-🔗 Automation Testing Repo: [https://github.com/Sudhir3456/myspringboot-mysql-crud-rest-api-automation]
- 
-
-
-
-
+## ✨ Author
+**Anishka Mudholkar**  
+📌 [GitHub](https://github.com/Anishka61)  
+📌 [LinkedIn](https://www.linkedin.com/in/anishka-mudholkar)  
 
